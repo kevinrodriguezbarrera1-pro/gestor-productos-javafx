@@ -12,7 +12,7 @@ public class FormularioAgregarProducto extends Stage {
     private ProductoServicio servicio;
     public FormularioAgregarProducto(ProductoServicio servicio){
         this.servicio = servicio;
-
+        //Titulo de la ventana
         setTitle("Agregar Producto");
         //Botón
         Button botonAgregar = new Button("Agregar");
