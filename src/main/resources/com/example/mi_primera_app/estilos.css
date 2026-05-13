@@ -1,0 +1,51 @@
+.root{
+    -fx-background-color: #f5f5f5;
+}
+
+.boton-agregar{
+    -fx-background-color: #2ecc71;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-padding: 8px 16px;
+    -fx-background-radius: 5px;
+}
+
+.boton-eliminar{
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-padding: 8px 16px;
+    -fx-background-radius: 5px;
+}
+
+.lista-view{
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+    -fx-background-radius: 5px;
+}
+
+.label-titulo{
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.label{
+    -fx-font-size: 13px;
+    -fx-text-fill: #555555;
+}
+
+.text-field{
+    -fx-border-color: #cccccc;
+    -fx-background-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 6px;
+}
+
+.boton-agregar:hover{
+    -fx-background-color: #27ae60;
+}
+
+.boton-eliminar:hover{
+    -fx-background-color: #c0392b;
+}
